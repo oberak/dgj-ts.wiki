@@ -32,6 +32,10 @@ $ yarn run dev # or npm run dev
 ```
 
 ## Add vuetify
+```
+$ yarn add vuetify
+```
+
 * /src/renderer/main.js
 ```
 import Vuetify from 'vuetify';
