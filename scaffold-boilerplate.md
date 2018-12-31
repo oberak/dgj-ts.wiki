@@ -4,7 +4,25 @@
 ```
 $ npm install -g vue-cli
 $ vue init simulatedgreg/electron-vue dgj-ts
+
+? Target directory exists. Continue? Yes
+? Application Name dgj-ts
+? Application Id com.casmall.dgj-ts
+? Application Version 0.0.1
+? Project description DGJ Truck Scale
+? Use Sass / Scss? No
+? Select which Vue plugins to install vue-electron, vue-router, vuex, vuex-elect
+ron
+? Use linting with ESLint? Yes
+? Which ESLint config would you like to use? Airbnb
+? Set up unit testing with Karma + Mocha? No
+? Set up end-to-end testing with Spectron + Mocha? No
+? What build tool would you like to use? builder
+
+   vue-cli · Generated "dgj-ts".
+warning Failed to append commit SHA on README.md
 ```
+
 
 ## Install dependencies and run app
 ```
