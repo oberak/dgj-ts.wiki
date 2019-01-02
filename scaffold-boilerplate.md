@@ -48,7 +48,7 @@ Vue.use(Vuetify);
 let whiteListedModules = ['vue', 'vuetify'] // add , 'vuetify'
 ```
 
-## Add Font Awesome
+## Add Font Awesome [(Ref)](https://vuetifyjs.com/ko/framework/icons)
 ```
 yarn add @fortawesome/vue-fontawesome'
 ```
