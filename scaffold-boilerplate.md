@@ -50,9 +50,11 @@ let whiteListedModules = ['vue', 'vuetify'] // add , 'vuetify'
 
 ## Add Font Awesome
 ```
-@fortawesome/vue-fontawesome'
+yarn add @fortawesome/free-solid-svg-icons
+yarn add @fortawesome/fontawesome-svg-core
+yarn add @fortawesome/vue-fontawesome'
 ```
-* Import to project
+* Import to project (main.js)
 ```
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 Vue.component('font-awesome-icon', FontAwesomeIcon)
