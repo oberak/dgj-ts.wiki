@@ -47,3 +47,13 @@ Vue.use(Vuetify);
 ```
 let whiteListedModules = ['vue', 'vuetify'] // add , 'vuetify'
 ```
+
+## Add Font Awesome
+```
+@fortawesome/vue-fontawesome'
+```
+* Import to project
+```
+import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
+Vue.component('font-awesome-icon', FontAwesomeIcon)
+```
