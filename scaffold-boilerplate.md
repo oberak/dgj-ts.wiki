@@ -50,12 +50,13 @@ let whiteListedModules = ['vue', 'vuetify'] // add , 'vuetify'
 
 ## Add Font Awesome
 ```
-yarn add @fortawesome/free-solid-svg-icons
-yarn add @fortawesome/fontawesome-svg-core
 yarn add @fortawesome/vue-fontawesome'
 ```
 * Import to project (main.js)
 ```
-import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
-Vue.component('font-awesome-icon', FontAwesomeIcon)
+import '@fortawesome/fontawesome-free/css/all.css';
+
+Vue.use(Vuetify, {
+  iconfont: 'fa',
+});
 ```
